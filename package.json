@@ -1,0 +1,28 @@
+{
+  "name": "breez-sdk-spark-expo-test",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild",
+    "prebuild:clean": "expo prebuild --clean",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@breeztech/breez-sdk-spark-react-native": "0.6.4-dev2",
+    "expo": "~54.0.27",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-fs": "^2.20.0"
+  },
+  "devDependencies": {
+    "@react-native/metro-config": "^0.82.1",
+    "@types/react": "~19.1.0",
+    "@types/react-native": "^0.72.8",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
